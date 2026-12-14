@@ -5,11 +5,11 @@
   
 [![roadmap.sh](https://roadmap.sh/card/wide/6620ffe8243716955f184bd1?variant=dark&roadmaps=javascript%2Capi-design%2Cgraphql)](https://roadmap.sh)
 
-<a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=ellenmelo19&utm_content=line">
-  <img
-    src="https://render.gitanimals.org/lines/ellenmelo19?pet-id=816294588324606056"
-    width="600"
-    height="120"
-  />
+<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=ellenmelo19&utm_content=farm">
+<img
+  src="https://render.gitanimals.org/farms/ellenmelo19"
+  width="500"
+  height="300"
+/>
 </a>
   
